@@ -30,7 +30,7 @@ function App() {
           <div className="w-full">
             <p className=" text-[1.4rem] max-w-[34rem] mb-9.5 leading-10.5">
               India’s most premium tattoo studio & some random stuff about us and how
-              <span className="font-edwards text-dark-green font-bold text-3xl"> aliens Tattoo </span>
+              ⠀<span className="font-edwards text-dark-green text-5xl"><span>aliens</span><span className="text-2xl">⠀</span><span>Tattoo</span></span>⠀
               is the one which you should choose.
             </p>
 
