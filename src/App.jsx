@@ -1,0 +1,82 @@
+
+import UnicornScene from "unicornstudio-react";
+
+function App() {
+  return (
+    <main className="overflow-hidden h-full">
+      <UnicornScene className="!absolute -z-10 !h-[110vh]" projectId="VGQmQNkFgoDfCTKSODRf" />
+      <div className="px-12 h-full flex flex-col ">
+        <nav className="flex justify-between px-7 pt-11.25">
+          <div className="flex items-center gap-2">
+            <img className="h-9" src="/logo/logo.svg" alt="" />
+            <h1 className="text-3xl tracking-tighter">aliens tattoo</h1>
+          </div>
+          <ul className="flex items-center gap-7 tracking-[-0.015em] text-lg font-medium">
+            <li>
+              <a href="#">home</a>
+            </li>
+            <li>
+              <a href="#">why we are special</a>
+            </li>
+            <li>
+              <a href="#">samples</a>
+            </li>
+            <li>
+              <a href="#">book an appointment</a>
+            </li>
+          </ul>
+        </nav>
+        <section className="flex items-end flex-1">
+          <div className="w-full">
+            <p className=" text-[1.4rem] max-w-[34rem] mb-9.5 leading-10.5">
+              India’s most premium tattoo studio & some random stuff about us and how
+              <span className="font-edwards text-dark-green font-bold text-3xl"> aliens Tattoo </span>
+              is the one which you should choose.
+            </p>
+
+            <svg className="mix-blend-darken" width="534" height="152" viewBox="0 0 534 152" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g filter="url(#texture)">
+                <rect x="23" y="23" width="488" height="106" fill="#93C65D" />
+              </g>
+              <text
+                fill="black"
+                xmlSpace="preserve"
+                style={{ whiteSpace: "pre" }}
+                fontFamily="Helvetica Now Display"
+                fontSize="50"
+                fontWeight="bold"
+                letterSpacing="-0.03em"
+              >
+                <tspan x="68" y="94.75">book appointment</tspan>
+              </text>
+              <defs>
+                <filter
+                  id="texture"
+                  x="0"
+                  y="0"
+                  width="534"
+                  height="152"
+                  filterUnits="userSpaceOnUse"
+                  colorInterpolationFilters="sRGB"
+                >
+                  <feFlood floodOpacity="0" result="BackgroundImageFix" />
+                  <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+                  <feTurbulence type="fractalNoise" baseFrequency="0.015 0.009" numOctaves="3" seed="2" />
+                  <feDisplacementMap in="shape" scale="20" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
+                </filter>
+              </defs>
+            </svg>
+
+
+            <div className="flex justify-between w-full text-[17rem] leading-63 h-63 tracking-[-0.06em]">
+              <div className="">we're</div>
+              <div className="mix-blend-color-burn text-dark-green">aliens*</div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  )
+}
+
+export default App

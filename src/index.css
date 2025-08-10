@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+/* Helvetica Now Display font faces */
+@font-face {
+  font-family: "Helvetica Now Display";
+  src: url("/fonts/HelveticaNowDisplay-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Helvetica Now Display";
+  src: url("/fonts/HelveticaNowDisplay-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Helvetica Now Display";
+  src: url("/fonts/HelveticaNowDisplay-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Edwards font face */
+@font-face {
+  font-family: "Edwards";
+  src: url("/fonts/Edwards.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-helvetica: "Helvetica Now Display", sans-serif;
+  --font-edwards: "Edwards", serif;
+  --color-green: #93c65d;
+--color-dark-green: #437013;
+}
+
+html,
+body {
+  font-family: "Helvetica Now Display", sans-serif;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+}
