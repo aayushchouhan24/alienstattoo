@@ -1,3 +1,155 @@
+.loader-ui-css-only {
+  animation: loader-fadeout 0.5s 3.2s forwards;
+}
+@keyframes loader-fadeout {
+  to {
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+  }
+}
+.loader-progress-bar {
+  width: 0%;
+  animation: loader-progress 3.2s linear forwards;
+}
+@keyframes loader-progress {
+  to {
+    width: 100%;
+  }
+}
+.loader-stack {
+  width: 320px;
+  height: 384px;
+}
+.loader-layer {
+  opacity: 0;
+  transition: opacity 0.3s;
+  pointer-events: none;
+}
+
+.loader-layer-1 {
+  width: 320px;
+  height: 384px;
+  z-index: 1;
+  transform: rotate(0deg);
+  opacity: 0;
+  animation: loader-reveal 0.3s 0s forwards;
+}
+.loader-layer-2 {
+  width: 256px;
+  height: 307px;
+  z-index: 2;
+  transform: rotate(6deg);
+  opacity: 0;
+  animation: loader-reveal 0.3s 0.3s forwards;
+}
+.loader-layer-3 {
+  width: 204.8px;
+  height: 245.76px;
+  z-index: 3;
+  transform: rotate(-5deg);
+  opacity: 0;
+  animation: loader-reveal 0.3s 0.6s forwards;
+}
+.loader-layer-4 {
+  width: 163.2px;
+  height: 195.84px;
+  z-index: 4;
+  transform: rotate(1deg);
+  opacity: 0;
+  animation: loader-reveal 0.3s 0.9s forwards;
+}
+.loader-layer-5 {
+  width: 131.2px;
+  height: 157.44px;
+  z-index: 5;
+  transform: rotate(-5deg);
+  opacity: 0;
+  animation: loader-reveal 0.3s 1.2s forwards;
+}
+.loader-layer-6 {
+  width: 105.6px;
+  height: 126.72px;
+  z-index: 6;
+  transform: rotate(3deg);
+  opacity: 0;
+  animation: loader-reveal 0.3s 1.5s forwards;
+}
+.loader-layer-7 {
+  width: 83.2px;
+  height: 99.84px;
+  z-index: 7;
+  transform: rotate(-4deg);
+  opacity: 0;
+  animation: loader-reveal 0.3s 1.8s forwards;
+}
+.loader-layer-8 {
+  width: 67.2px;
+  height: 80.64px;
+  z-index: 8;
+  transform: rotate(5deg);
+  opacity: 0;
+  animation: loader-reveal 0.3s 2.1s forwards;
+}
+
+@keyframes loader-reveal {
+  to {
+    opacity: 1;
+  }
+}
+
+.loader-layers-1 .loader-layer-1 {
+  opacity: 1;
+}
+.loader-layers-2 .loader-layer-1,
+.loader-layers-2 .loader-layer-2 {
+  opacity: 1;
+}
+.loader-layers-3 .loader-layer-1,
+.loader-layers-3 .loader-layer-2,
+.loader-layers-3 .loader-layer-3 {
+  opacity: 1;
+}
+.loader-layers-4 .loader-layer-1,
+.loader-layers-4 .loader-layer-2,
+.loader-layers-4 .loader-layer-3,
+.loader-layers-4 .loader-layer-4 {
+  opacity: 1;
+}
+.loader-layers-5 .loader-layer-1,
+.loader-layers-5 .loader-layer-2,
+.loader-layers-5 .loader-layer-3,
+.loader-layers-5 .loader-layer-4,
+.loader-layers-5 .loader-layer-5 {
+  opacity: 1;
+}
+.loader-layers-6 .loader-layer-1,
+.loader-layers-6 .loader-layer-2,
+.loader-layers-6 .loader-layer-3,
+.loader-layers-6 .loader-layer-4,
+.loader-layers-6 .loader-layer-5,
+.loader-layers-6 .loader-layer-6 {
+  opacity: 1;
+}
+.loader-layers-7 .loader-layer-1,
+.loader-layers-7 .loader-layer-2,
+.loader-layers-7 .loader-layer-3,
+.loader-layers-7 .loader-layer-4,
+.loader-layers-7 .loader-layer-5,
+.loader-layers-7 .loader-layer-6,
+.loader-layers-7 .loader-layer-7 {
+  opacity: 1;
+}
+.loader-layers-8 .loader-layer-1,
+.loader-layers-8 .loader-layer-2,
+.loader-layers-8 .loader-layer-3,
+.loader-layers-8 .loader-layer-4,
+.loader-layers-8 .loader-layer-5,
+.loader-layers-8 .loader-layer-6,
+.loader-layers-8 .loader-layer-7,
+.loader-layers-8 .loader-layer-8 {
+  opacity: 1;
+}
 @import "tailwindcss";
 
 /* Helvetica Now Display font faces */
@@ -36,7 +188,7 @@
   --font-helvetica: "Helvetica Now Display", sans-serif;
   --font-edwards: "Edwards", serif;
   --color-green: #93c65d;
---color-dark-green: #437013;
+  --color-dark-green: #437013;
 }
 
 html,

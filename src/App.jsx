@@ -1,9 +1,44 @@
-
 import UnicornScene from "unicornstudio-react";
 
 function App() {
+  // Loader UI only, no JS logic
+  const images = [
+    "/images/1.png",
+    "/images/2.png",
+    "/images/3.png",
+    "/images/4.png",
+    "/images/1.png",
+    "/images/2.png",
+    "/images/3.png",
+    "/images/4.png",
+  ];
+
   return (
     <main className="overflow-hidden h-full">
+      <div className="fixed inset-0 bg-[#f4f4f4] flex items-center justify-center z-100 loader-ui-css-only">
+        <div className="absolute left-32 bottom-70 flex flex-col items-start">
+          <div className="w-48 h-1 bg-gray-300 rounded-full mb-4 overflow-hidden">
+            <div className="h-full bg-gray-600 rounded-full loader-progress-bar" />
+          </div>
+          <p className="text-gray-600 font-medium text-lg tracking-wide">loading your experience</p>
+        </div>
+        <div className="relative flex items-center justify-center loader-stack">
+          {images.map((src, idx) => (
+            <div
+              key={idx}
+              className={`loader-layer loader-layer-${idx + 1} absolute`}
+            >
+              <img
+                src={src}
+                alt={`Loading layer ${idx + 1}`}
+                className="object-cover"
+                draggable={false}
+              />
+            </div>
+          ))}
+        </div>
+      </div>
+
       <UnicornScene className="!absolute -z-10 !h-[110vh]" projectId="ogk1ZSAnHQxg8VbxiFeW" />
       <div className="px-12 h-full flex flex-col ">
         <nav className="flex justify-between px-7 pt-11.25">
@@ -35,7 +70,7 @@ function App() {
             </p>
 
             <a href="https://www.alienstattoo.com/">
-              <svg className="mix-blend-darken" width="534" height="152" viewBox="0 0 534 152" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <svg className="mix-blend-darken hover:brightness-115" width="534" height="152" viewBox="0 0 534 152" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <g filter="url(#texture)">
                   <rect x="23" y="23" width="488" height="106" fill="#93C65D" />
                 </g>
