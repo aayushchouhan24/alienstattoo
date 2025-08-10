@@ -4,7 +4,7 @@ import UnicornScene from "unicornstudio-react";
 function App() {
   return (
     <main className="overflow-hidden h-full">
-      <UnicornScene className="!absolute -z-10 !h-[110vh]" projectId="b4c8ifN8zcFHm50QvH2v" />
+      <UnicornScene className="!absolute -z-10 !h-[110vh]" projectId="ogk1ZSAnHQxg8VbxiFeW" />
       <div className="px-12 h-full flex flex-col ">
         <nav className="flex justify-between px-7 pt-11.25">
           <div className="flex items-center gap-2">
