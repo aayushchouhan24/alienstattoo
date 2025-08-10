@@ -1,5 +1,5 @@
 import UnicornScene from "unicornstudio-react";
-
+import Ribbons from './Ribbons';
 function App() {
   // Loader UI only, no JS logic
   const images = [
@@ -15,6 +15,14 @@ function App() {
 
   return (
     <main className="overflow-hidden h-full">
+      <div className="absolute w-screen h-screen mix-blend-lighten">
+        <Ribbons
+          baseThickness={30}
+          colors={['#000']}
+          speedMultiplier={.4}
+          maxAge={500}
+        />
+      </div>
       <div className="fixed inset-0 bg-[#f4f4f4] flex items-center justify-center z-100 loader-ui-css-only">
         <div className="absolute left-32 bottom-70 flex flex-col items-start">
           <div className="w-48 h-1 bg-gray-300 rounded-full mb-4 overflow-hidden">
@@ -70,7 +78,7 @@ function App() {
             </p>
 
             <a href="https://www.alienstattoo.com/">
-              <svg className="mix-blend-darken hover:brightness-115" width="534" height="152" viewBox="0 0 534 152" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <svg className="mix-blend-darken hover:brightness-105 hover:scale-105 transition-transform duration-200 " width="534" height="152" viewBox="0 0 534 152" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <g filter="url(#texture)">
                   <rect x="23" y="23" width="488" height="106" fill="#93C65D" />
                 </g>
@@ -97,14 +105,16 @@ function App() {
                   >
                     <feFlood floodOpacity="0" result="BackgroundImageFix" />
                     <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
-                    <feTurbulence type="fractalNoise" baseFrequency="0.015 0.009" numOctaves="3" seed="2" />
-                    <feDisplacementMap in="shape" scale="20" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
+                    <feTurbulence type="fractalNoise" baseFrequency="0.015 0.009" numOctaves="3" seed="2">
+                      <animate attributeName="seed" values="2;1000" dur="200s" repeatCount="indefinite" />
+                    </feTurbulence>
+                    <feDisplacementMap in="shape" scale="25" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
                   </filter>
                 </defs>
               </svg>
             </a>
 
-            <div className="flex justify-between w-full text-[17rem] leading-63 h-63 tracking-[-0.06em]">
+            <div className="flex justify-between w-full text-[17rem] leading-63 h-63 tracking-[-0.06em] pointer-events-none">
               <div className="">we're</div>
               <div className="mix-blend-color-burn text-dark-green">aliens*</div>
             </div>
