@@ -15,7 +15,7 @@ function App() {
 
   return (
     <main className="overflow-hidden h-full">
-      <div className="absolute w-screen h-screen mix-blend-lighten">
+      <div className="absolute w-screen h-screen z-200">
         <Ribbons
           baseThickness={30}
           colors={['#000']}
@@ -106,7 +106,7 @@ function App() {
                     <feFlood floodOpacity="0" result="BackgroundImageFix" />
                     <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
                     <feTurbulence type="fractalNoise" baseFrequency="0.015 0.009" numOctaves="3" seed="2">
-                      <animate attributeName="seed" values="2;1000" dur="200s" repeatCount="indefinite" />
+                      <animate attributeName="seed" values="2;1000" dur="500s" repeatCount="indefinite" />
                     </feTurbulence>
                     <feDisplacementMap in="shape" scale="25" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
                   </filter>
