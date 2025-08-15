@@ -1,5 +1,7 @@
 import UnicornScene from "unicornstudio-react";
 import Ribbons from './Ribbons';
+
+import { useEffect, useState } from "react";
 function App() {
   // Loader UI only, no JS logic
   const images = [
@@ -12,6 +14,31 @@ function App() {
     "/images/3.png",
     "/images/4.png",
   ];
+
+  // Device/resolution check
+  const [unsupported, setUnsupported] = useState(false);
+  useEffect(() => {
+    function checkDevice() {
+      // Check for small screens or touch devices
+      const isSmall = window.innerWidth < 1024;
+      const isTouch = 'ontouchstart' in window || navigator.maxTouchPoints > 1;
+      setUnsupported(isSmall || isTouch);
+    }
+    checkDevice();
+    window.addEventListener('resize', checkDevice);
+    return () => window.removeEventListener('resize', checkDevice);
+  }, []);
+
+  if (unsupported) {
+    return (
+      <div style={{ minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center", background: "#f4f4f4" }}>
+        <div style={{ textAlign: "center" }}>
+          <h2 style={{ fontSize: 28, color: "#222", marginBottom: 16 }}>Not supported device/resolution</h2>
+          <p style={{ fontSize: 18, color: "#555" }}>This app is only for PC/laptop devices.<br />Please open on a desktop for the best experience.</p>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <main className="overflow-hidden h-full">
